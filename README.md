@@ -1,4 +1,4 @@
-# Salut, moi c'est Maël 👋
+# Salut, moi c'est Mael 👋
 
 Étudiant en **2ᵉ année de BUT Informatique** (parcours *Réalisation d'applications*) à l'**IUT de Bayonne et du Pays Basque**.
 J'aime concevoir des applications web complètes, de l'idée à la mise en ligne, surtout autour de sujets qui me passionnent : le jeu vidéo et l'apprentissage.
@@ -75,5 +75,5 @@ Le code de mes projets personnels est privé. Il est **disponible sur demande** 
 
 ## 📫 Me contacter
 
-- 💼 LinkedIn : <!-- À COMPLÉTER : lien vers ton profil -->
-- ✉️ E-mail : <!-- À COMPLÉTER -->
+- 💼 LinkedIn : https://www.linkedin.com/in/mael-de-almeida-lagiere/
+- ✉️ E-mail : dealmeida.mael.64@gmail.com
